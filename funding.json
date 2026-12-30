@@ -39,7 +39,7 @@
     {
       "guid": "ogcops",
       "name": "OGCOPS",
-      "description": "A free Open Graph image generator with over 100 templates, previews for 8 platforms and a free REST API. No login and no watermarks.",
+      "description": "A free Open Graph image generator with over 180 templates, previews for 8 platforms and a free REST API. No login and no watermarks.",
       "webpageUrl": {
         "url": "https://og.codercops.com",
         "wellKnown": "https://og.codercops.com/.well-known/funding-manifest-urls"

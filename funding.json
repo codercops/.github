@@ -6,7 +6,7 @@
     "role": "owner",
     "name": "CODERCOPS",
     "email": "hello@codercops.com",
-    "description": "CODERCOPS is a small software studio in India. We build and maintain four MIT-licensed developer tools: an embeddable AI chat widget, an OG image generator, a set of in-browser developer utilities, and the bot that runs our contributor community. All of them are free to use and self-host. We don't sell them or a hosted version of them. Close to 60 people have had pull requests merged across the four repos, many of them first-time open source contributors.",
+    "description": "CODERCOPS is a small software studio in India. We build and maintain four MIT-licensed developer tools: an embeddable AI chat widget, an OG image generator, a set of in-browser developer utilities, and the bot that runs our contributor community. All of them are free to use and self-host. We don't sell them or a hosted version of them. 72 people outside our team have had pull requests merged across the four repos, many of them first-time open source contributors.",
     "webpageUrl": {
       "url": "https://oss.codercops.com",
       "wellKnown": "https://oss.codercops.com/.well-known/funding-manifest-urls"
@@ -111,7 +111,7 @@
       {
         "guid": "github-sponsors",
         "type": "payment-provider",
-        "address": "https://github.com/sponsors/anurag629",
+        "address": "https://github.com/sponsors/codercops",
         "description": "GitHub Sponsors, one-time or monthly."
       },
       {
